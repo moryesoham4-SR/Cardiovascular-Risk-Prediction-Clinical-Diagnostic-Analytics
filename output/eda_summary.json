@@ -1,0 +1,10 @@
+{
+    "total_patients": 1500,
+    "positive_cases": 198,
+    "prevalence_rate": 13.2,
+    "mean_age": 54.06,
+    "mean_cholesterol": 243.08,
+    "mean_resting_bp": 131.06,
+    "male_ratio": 64.53,
+    "missing_values": 0
+}
